@@ -1,0 +1,57 @@
+Arduino Pro Micro 5V 16MHz ATmega32U4
+
+Quantity: 1 — $8–15
+
+Acts as a USB joystick controller without requiring a separate power supply.
+
+
+
+
+AS5600 magnetic rotary encoder module
+
+Quantity: 2 — $6–12 total
+
+One contactless position sensor per pedal.
+
+
+
+
+TCA9548A I2C multiplexer
+
+Quantity: 1 — $3–6
+
+Allows both sensors to communicate digitally with the Arduino at full sensor resolution.
+
+
+
+
+Diametrically magnetized magnets
+
+Quantity: 2 — $3–5
+
+Often included with the AS5600 sensors.
+
+
+
+
+608ZZ ball bearings
+
+Quantity: 4 — $4–8
+
+Supports the pedal pivot shafts.
+
+
+
+
+8 mm steel pivot shafts
+
+Quantity: 2 — $5–10
+
+
+
+
+Extension springs
+
+Quantity: 4 — $5–10
+
+Two opposing springs per pedal for automatic centering.
