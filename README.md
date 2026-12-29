@@ -12,3 +12,6 @@ M3x22mm hex bolts
 or their equivalents 
 
 Also your choice of wood screw depending on what you use for a base. I used 3/4" which also should work nicely for attaching the pedals to the pedal mounts
+
+
+updated base and pedal mount to allow for a 8mm bearing and ~6.3x10mm spring to create a centering detent for the pedals
